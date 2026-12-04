@@ -71,7 +71,7 @@ print("Bitwise NOT:", ~a)
 print("Left Shift:", a << 1)
 print("Right Shift:", a >> 1)
 
-4. Mention Marks of English, Islamiat and Maths out of 100 and Calculate Percentage
+# 4. Mention Marks of English, Islamiat and Maths out of 100 and Calculate Percentage
 Marks_1=int(input("Enter the marks of English :"))
 Marks_2=int(input("Enter the marks of Islamiat :"))
 Marks_3=int(input("Enter the marks of Maths :"))
